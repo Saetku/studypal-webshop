@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="StudyPal Shop – wähle deinen Plan (Demo, Pro, Lifetime)." />
+  <title>StudyPal – Shop</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="StudyPal Startseite">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span class="brand-name">StudyPal</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="about.html">About</a>
+        <a href="license.html">Lizenz</a>
+        <a href="privacy.html">Datenschutz</a>
+        <a href="imprint.html">Impressum</a>
+        <a href="contact.html">Kontakt</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Anzeigeoptionen">
+        <button class="btn btn-ghost" type="button" data-action="theme" aria-pressed="false">Theme</button>
+        <button class="btn btn-ghost" type="button" data-action="contrast" aria-pressed="false">Kontrast</button>
+        <button class="btn btn-ghost" type="button" data-action="motion" aria-pressed="false">Motion</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section class="section">
+      <div class="container">
+        <p class="kicker">Shop</p>
+        <h1>Wähle deinen StudyPal-Plan</h1>
+        <p class="muted">
+          Hinweis: Dieser Webshop ist ein Übungsprojekt. Bezahlung und Lieferung sind gemockt.
+          Der Warenkorb wird lokal (localStorage) gespeichert.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container shop-layout">
+        <div class="shop-products" aria-label="Produkte">
+          <div class="grid-3">
+            <article class="card price-card">
+              <h2 class="h3like">Free Demo</h2>
+              <p class="price">€0</p>
+              <ul class="check">
+                <li>Live-Preview (Timer + Mini-ToDo)</li>
+                <li>1 Template</li>
+                <li>Lokale Speicherung</li>
+              </ul>
+              <a class="btn btn-secondary" href="index.html#preview">Demo starten</a>
+            </article>
+
+            <article class="card price-card featured" aria-label="Empfohlen">
+              <div class="badge-row">
+                <span class="badge">Empfohlen</span>
+              </div>
+              <h2 class="h3like">Pro Abo</h2>
+              <p class="price">ab €4,90 <span class="muted">/ Monat</span></p>
+              <ul class="check">
+                <li>Alle Templates</li>
+                <li>Statistiken (Mock)</li>
+                <li>Prioritäten & Routine</li>
+              </ul>
+
+              <div class="button-row">
+                <button class="btn btn-primary" type="button" data-add-product="pro_month">Pro Monat</button>
+                <button class="btn btn-secondary" type="button" data-add-product="pro_year">Pro Jahr</button>
+              </div>
+
+              <p class="hint muted">Abo wird nicht real abgeschlossen (Mock).</p>
+            </article>
+
+            <article class="card price-card">
+              <h2 class="h3like">Lifetime</h2>
+              <p class="price">€39</p>
+              <ul class="check">
+                <li>Einmalzahlung</li>
+                <li>Alle Templates</li>
+                <li>1 Person, bis 2 Geräte</li>
+              </ul>
+              <button class="btn btn-secondary" type="button" data-add-product="lifetime">
+                In den Warenkorb
+              </button>
+            </article>
+          </div>
+
+          <div class="card shop-note" role="note" aria-label="Hinweise">
+            <h2 class="h3like">Rechtliches kurz erklärt</h2>
+            <p class="muted">
+              Mit dem Kauf erwirbst du eine Lizenz zur Nutzung. Details findest du auf der
+              <a href="license.html">Lizenz-Seite</a>. Datenschutzinformationen stehen in der
+              <a href="privacy.html">Datenschutzerklärung</a>.
+            </p>
+            <div class="legal-links">
+              <a class="btn btn-ghost" href="accessibility.html">Barrierefreiheit</a>
+              <a class="btn btn-ghost" href="media-licenses.html">Medien & Lizenzen</a>
+              <a class="btn btn-ghost" href="about.html">About / Marke</a>
+              <a class="btn btn-ghost" href="imprint.html">Impressum</a>
+              <a class="btn btn-ghost" href="contact.html">Kontakt</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card cart" aria-label="Warenkorb">
+          <div class="cart-head">
+            <h2 class="h3like">Warenkorb</h2>
+            <span class="badge" data-cart-count>0</span>
+          </div>
+
+          <p class="muted cart-live" aria-live="polite" data-cart-live>
+            Noch keine Produkte im Warenkorb.
+          </p>
+
+          <ul class="cart-list" data-cart-list aria-label="Warenkorb-Positionen"></ul>
+
+          <form class="cart-coupon" data-coupon-form aria-label="Rabattcode">
+            <label class="field">
+              <span>Rabattcode</span>
+              <input name="coupon" type="text" maxlength="16" autocomplete="off" placeholder="z. B. STUDY10" />
+            </label>
+            <button class="btn btn-ghost" type="submit">Anwenden</button>
+          </form>
+
+          <div class="cart-totals" aria-label="Summe">
+            <div class="row">
+              <span class="muted">Zwischensumme</span>
+              <strong data-cart-subtotal>€0,00</strong>
+            </div>
+            <div class="row">
+              <span class="muted">Rabatt</span>
+              <strong data-cart-discount>€0,00</strong>
+            </div>
+            <div class="row total">
+              <span>Gesamt</span>
+              <strong data-cart-total>€0,00</strong>
+            </div>
+          </div>
+
+          <a class="btn btn-primary cart-checkout" href="checkout.html">Zur Kasse</a>
+
+          <p class="hint muted">Checkout ist gemockt. Es werden keine echten Zahlungen verarbeitet.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-label="FAQ">
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Ist das ein echter Shop?</h3>
+            <p class="muted">Nein. Übungsprojekt. Warenkorb/Checkout sind nur eine Simulation.</p>
+          </article>
+          <article class="card">
+            <h3>Welche Lizenz erwerbe ich?</h3>
+            <p class="muted">Du erwirbst eine nicht-exklusive Lizenz. Details: Lizenz-Seite.</p>
+          </article>
+          <article class="card">
+            <h3>Speichert ihr Daten?</h3>
+            <p class="muted">Nur lokal im Browser (Einstellungen, Warenkorb). Siehe Datenschutz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">StudyPal</span>
+        </div>
+        <p class="muted">Übungsprojekt-Webshop für eine Produktivitäts-App. Kein echter Verkauf.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Seiten</h3>
+        <ul class="footer-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+          <li><a href="accessibility.html">Barrierefreiheit</a></li>
+          <li><a href="media-licenses.html">Medien & Lizenzen</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Recht</h3>
+        <ul class="footer-list">
+          <li><a href="license.html">Lizenz</a></li>
+          <li><a href="privacy.html">Datenschutz</a></li>
+          <li><a href="imprint.html">Impressum</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <small class="muted">© <span data-year></span> StudyPal Software Studio </small>
+    </div>
+  </footer>
+</body>
+</html>

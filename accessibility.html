@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Barrierefreiheitserklärung für den StudyPal Webshop (Übungsprojekt)." />
+  <title>StudyPal – Barrierefreiheit</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="StudyPal Startseite">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span class="brand-name">StudyPal</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="license.html">Lizenz</a>
+        <a href="privacy.html">Datenschutz</a>
+        <a href="imprint.html">Impressum</a>
+      </nav>
+
+      <div class="header-actions" aria-label="Anzeigeoptionen">
+        <button class="btn btn-ghost" type="button" data-action="theme" aria-pressed="false">Theme</button>
+        <button class="btn btn-ghost" type="button" data-action="contrast" aria-pressed="false">Kontrast</button>
+        <button class="btn btn-ghost" type="button" data-action="motion" aria-pressed="false">Motion</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section class="section">
+      <div class="container">
+        <p class="kicker">Barrierefreiheit</p>
+        <h1>Barrierefreiheitserklärung</h1>
+        <p class="muted">
+          StudyPal ist ein Übungsprojekt-Webshop. Ziel ist eine möglichst gute Zugänglichkeit nach WCAG 2.2 AA.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Erklärung">
+      <div class="container">
+        <div class="card">
+          <h2>Stand der Vereinbarkeit</h2>
+          <p class="muted">
+            Diese Website ist so gestaltet, dass sie weitgehend mit den Web Content Accessibility Guidelines (WCAG) 2.2
+            auf Konformitätsstufe AA vereinbar ist.
+          </p>
+
+          <h2>Maßnahmen</h2>
+          <ul class="check">
+            <li>Semantische Struktur (Header, Navigation, Hauptinhalt, Footer)</li>
+            <li>Tastaturbedienbarkeit und sichtbarer Fokus</li>
+            <li>Kontrastreiches Design + optionaler High-Contrast-Modus</li>
+            <li>Formulare mit Labels, verständlichen Hinweisen und aria-live bei Statusmeldungen</li>
+            <li>Bewegung/Animationen werden bei „prefers-reduced-motion“ reduziert</li>
+          </ul>
+
+          <h2>Bekannte Einschränkungen</h2>
+          <ul class="check">
+            <li>In seltenen Fällen können sehr lange Texte auf kleinen Displays zusätzliche Scrollwege verursachen.</li>
+            <li>Der Shop/Checkout ist gemockt; es gibt keine echte Bestellbestätigung per E-Mail.</li>
+          </ul>
+
+          <h2>Feedback und Kontakt</h2>
+          <p class="muted">
+            Wenn dir Barrieren auffallen, melde dich bitte unter:
+            <a href="mailto:accessibility@studypal.example">accessibility@studypal.example</a>
+            oder über die <a href="contact.html">Kontaktseite</a>.
+          </p>
+
+          <h2>Erstellung und Prüfung</h2>
+          <ul class="check">
+            <li>Erklärung erstellt am: <strong>07.01.2026</strong></li>
+            <li>Letzte Überprüfung: <strong>07.01.2026</strong> (Selbsttest, Tastatur/Screenreader-Basics)</li>
+            <li>Empfohlene Prüftools: WAVE / axe DevTools (für manuelle Kontrolle)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">StudyPal</span>
+        </div>
+        <p class="muted">Übungsprojekt. Kein echter Verkauf.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Seiten</h3>
+        <ul class="footer-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title">Recht</h3>
+        <ul class="footer-list">
+          <li><a href="license.html">Lizenz</a></li>
+          <li><a href="privacy.html">Datenschutz</a></li>
+          <li><a href="imprint.html">Impressum</a></li>
+          <li><a href="media-licenses.html">Medien & Lizenzen</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <small class="muted">© <span data-year></span> StudyPal Software Studio </small>
+    </div>
+  </footer>
+</body>
+</html>
