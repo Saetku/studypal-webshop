@@ -98,14 +98,31 @@ a:hover{
   letter-spacing: .2px;
 }
 
+/* Logo Container (bigger so owl is readable) */
 .brand-mark{
   display: inline-grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--primary) 20%, var(--surface));
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--primary) 22%, var(--surface));
   border: 1px solid var(--border);
+  box-shadow: 0 8px 18px rgba(0,0,0,.20);
+
+  position: relative;
+  color: transparent;
+}
+
+/* Owl Icon (SVG mask, crisp at any size) */
+.brand-mark::before{
+  content: "";
+  width: 28px;
+  height: 28px;
+  display: block;
+  background: var(--text);
+
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M5%209c2-3%204-4%207-4s5%201%207%204%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M7%2010v5c0%202%202%204%205%204s5-2%205-4v-5%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27/%3E%3Ccircle%20cx%3D%279.5%27%20cy%3D%2712%27%20r%3D%271%27%20fill%3D%27%23000%27/%3E%3Ccircle%20cx%3D%2714.5%27%20cy%3D%2712%27%20r%3D%271%27%20fill%3D%27%23000%27/%3E%3Cpath%20d%3D%27M12%2013l-1%202h2z%27%20fill%3D%27%23000%27/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%3E%3Cpath%20d%3D%27M5%209c2-3%204-4%207-4s5%201%207%204%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27/%3E%3Cpath%20d%3D%27M7%2010v5c0%202%202%204%205%204s5-2%205-4v-5%27%20fill%3D%27none%27%20stroke%3D%27%23000%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27/%3E%3Ccircle%20cx%3D%279.5%27%20cy%3D%2712%27%20r%3D%271%27%20fill%3D%27%23000%27/%3E%3Ccircle%20cx%3D%2714.5%27%20cy%3D%2712%27%20r%3D%271%27%20fill%3D%27%23000%27/%3E%3Cpath%20d%3D%27M12%2013l-1%202h2z%27%20fill%3D%27%23000%27/%3E%3C/svg%3E") center/contain no-repeat;
 }
 
 .site-nav{
@@ -421,20 +438,6 @@ input{
   display: flex;
   justify-content: flex-end;
   margin-bottom: 8px;
-}
-
-.legal-teaser{
-  background: color-mix(in srgb, var(--bg) 25%, var(--surface));
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 18px;
-}
-
-.legal-links{
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-top: 12px;
 }
 
 .site-footer{
